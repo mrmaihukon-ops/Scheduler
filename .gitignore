@@ -1,0 +1,19 @@
+# Secrets & local data – never commit
+backend/.env
+backend/secrets/
+backend/data/
+client_secret*.json
+*.log
+.claude/
+*.db
+*.db-wal
+*.db-shm
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Node
+node_modules/
+frontend/dist/
